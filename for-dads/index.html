@@ -1,274 +1,148 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Family Calendar for Dads — Always Know What's Happening | Kinetic</title>
-  <meta name="description" content="Kinetic is the family calendar app for dads who want to stay in the loop. Both parents get the same AI morning briefing — nobody's the default parent for schedule info anymore." />
-  <link rel="canonical" href="https://kineticfam.com/for-dads/" />
-  <meta property="og:title" content="Family Calendar for Dads — Kinetic">
-  <meta property="og:description" content="Always know what's happening with your kids. Kinetic sends every parent the same daily briefing.">
-  <meta property="og:url" content="https://kineticfam.com/for-dads/">
-  <meta property="og:type" content="website">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Family Calendar for Dads — Kinetic",
-    "url": "https://kineticfam.com/for-dads/",
-    "description": "Kinetic helps dads stay equally informed about the family schedule with a daily AI morning briefing — so nobody has to be the default parent for schedule information.",
-    "publisher": { "@type": "Organization", "name": "Kinetic Harmony LLC", "url": "https://kineticfam.com" }
-  }
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    :root {
-            --navy:  #2E3A59;
-            --blue:  #AFCBFF;
-            --sage:  #CFE8D5;
-            --beige: #F5F1EA;
-            --gray:  #7A7A7A;
-            --white: #FFFFFF;
-        }
-    body { font-family: 'Inter', -apple-system, sans-serif; background: #fff; color: var(--text); }
-    h1, h2, h3 { font-family: 'DM Sans', 'Inter', sans-serif; }
-
-    .nav { background: white; border-bottom: 1px solid var(--gray-200); padding: 0 24px; }
-    .nav-inner { max-width: 1000px; margin: 0 auto; height: 64px; display: flex; align-items: center; gap: 16px; }
-    .nav-logo { font-family: 'DM Sans', sans-serif; font-size: 1.4rem; font-weight: 800; color: var(--blue); text-decoration: none; }
-    .nav-logo span { color: var(--orange); }
-    .nav-spacer { flex: 1; }
-    .nav-cta { background: var(--blue); color: white; font-size: 0.88rem; font-weight: 600; padding: 8px 18px; border-radius: 10px; text-decoration: none; }
-
-    /* Hero */
-    .hero {
-      background: linear-gradient(135deg, #f0f7ff 0%, #fff 50%, #fff8f0 100%);
-      padding: 80px 24px 64px;
-      text-align: center;
-    }
-    .hero-badge {
-      display: inline-block;
-      background: rgba(21,101,192,0.1);
-      color: var(--blue);
-      font-size: 0.82rem;
-      font-weight: 600;
-      padding: 6px 16px;
-      border-radius: 100px;
-      margin-bottom: 20px;
-    }
-    .hero h1 {
-      font-size: clamp(2.2rem, 6vw, 3.5rem);
-      font-weight: 800;
-      color: var(--dark);
-      max-width: 760px;
-      margin: 0 auto 20px;
-      line-height: 1.12;
-    }
-    .hero-sub {
-      font-size: 1.15rem;
-      color: var(--text-secondary);
-      max-width: 560px;
-      margin: 0 auto 40px;
-      line-height: 1.65;
-    }
-    .divider { height: 3px; background: linear-gradient(to right, var(--blue), var(--orange)); max-width: 160px; margin: 0 auto 40px; border-radius: 2px; }
-    .signup-row { display: flex; gap: 10px; max-width: 440px; margin: 0 auto; }
-    .signup-input { flex: 1; padding: 14px 18px; border: 2px solid var(--gray-200); border-radius: 12px; font-family: 'Inter', sans-serif; font-size: 0.95rem; outline: none; color: var(--text); }
-    .signup-input:focus { border-color: var(--blue); }
-    .signup-btn {
-      background: var(--blue);
-      color: white; border: none; border-radius: 12px; padding: 14px 24px;
-      font-family: 'Inter', sans-serif; font-size: 0.95rem; font-weight: 700; cursor: pointer;
-      white-space: nowrap; text-decoration: none; display: inline-block;
-    }
-    .signup-note { font-size: 0.8rem; color: var(--text-secondary); margin-top: 10px; text-align: center; }
-
-    /* Scenario section */
-    .scenario { background: var(--dark); padding: 80px 24px; }
-    .scenario-inner { max-width: 800px; margin: 0 auto; text-align: center; }
-    .scenario h2 { font-family: 'DM Sans', sans-serif; font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 800; color: white; margin-bottom: 40px; }
-    .scenario-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
-    @media (max-width: 600px) { .scenario-grid { grid-template-columns: 1fr; } }
-    .scenario-card { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12); border-radius: 16px; padding: 24px; text-align: left; }
-    .scenario-card .emoji { font-size: 1.8rem; margin-bottom: 12px; }
-    .scenario-card h3 { font-size: 0.95rem; font-weight: 700; color: white; margin-bottom: 8px; }
-    .scenario-card p { font-size: 0.88rem; color: rgba(255,255,255,0.65); line-height: 1.6; margin: 0; }
-
-    /* How it works */
-    .how-section { max-width: 900px; margin: 0 auto; padding: 80px 24px; }
-    .how-section h2 { font-size: clamp(1.6rem, 4vw, 2.3rem); font-weight: 800; color: var(--dark); margin-bottom: 12px; }
-    .how-intro { font-size: 1.05rem; color: var(--text-secondary); margin-bottom: 48px; line-height: 1.65; max-width: 620px; }
-    .how-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-    @media (max-width: 700px) { .how-grid { grid-template-columns: 1fr; max-width: 400px; } }
-    .how-card { background: var(--gray-50); border: 1.5px solid var(--gray-200); border-radius: 18px; padding: 28px 22px; }
-    .how-card .icon { font-size: 2rem; margin-bottom: 14px; }
-    .how-card h3 { font-size: 1rem; font-weight: 700; color: var(--dark); margin-bottom: 8px; }
-    .how-card p { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; margin: 0; }
-
-    /* Equalizer section */
-    .equal-section { background: var(--gray-50); padding: 80px 24px; }
-    .equal-inner { max-width: 860px; margin: 0 auto; }
-    .equal-inner h2 { font-size: clamp(1.6rem, 4vw, 2.3rem); font-weight: 800; color: var(--dark); margin-bottom: 20px; }
-    .equal-inner p { font-size: 1.05rem; color: var(--text-secondary); line-height: 1.75; margin-bottom: 20px; }
-    .equal-list { list-style: none; display: flex; flex-direction: column; gap: 14px; margin-top: 32px; }
-    .equal-list li { display: flex; align-items: flex-start; gap: 14px; font-size: 1rem; color: var(--text); line-height: 1.5; }
-    .equal-list li .check { width: 24px; height: 24px; background: var(--blue); border-radius: 50%; color: white; font-size: 0.75rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px; }
-
-    /* Quote */
-    .quote-section { padding: 80px 24px; text-align: center; }
-    .quote-section blockquote { font-family: 'DM Sans', sans-serif; font-size: clamp(1.3rem, 3.5vw, 1.8rem); font-weight: 700; color: var(--dark); max-width: 700px; margin: 0 auto 20px; line-height: 1.35; font-style: italic; }
-    .quote-section .attribution { color: var(--text-secondary); font-size: 0.9rem; }
-
-    /* CTA */
-    .cta-final { padding: 80px 24px; text-align: center; background: var(--dark); }
-    .cta-final h2 { font-size: clamp(1.8rem, 5vw, 2.8rem); font-weight: 800; color: white; margin-bottom: 16px; }
-    .cta-final p { color: rgba(255,255,255,0.65); font-size: 1.05rem; margin-bottom: 36px; max-width: 520px; margin-left: auto; margin-right: auto; }
-    .cta-btn { display: inline-block; background: linear-gradient(135deg, var(--orange), #FFA000); color: white; font-size: 1rem; font-weight: 700; padding: 16px 36px; border-radius: 14px; text-decoration: none; }
-
-    /* Related */
-    .related { padding: 64px 24px; }
-    .related-inner { max-width: 900px; margin: 0 auto; }
-    .related h3 { font-size: 1.2rem; font-weight: 700; color: var(--dark); margin-bottom: 20px; }
-    .related-links { display: flex; gap: 14px; flex-wrap: wrap; }
-    .related-link { background: var(--gray-50); border: 1.5px solid var(--gray-200); border-radius: 12px; padding: 14px 18px; text-decoration: none; color: var(--text); font-size: 0.9rem; font-weight: 500; }
-
-    .footer { background: var(--dark); padding: 32px 24px; text-align: center; }
-    .footer-links { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 12px; }
-    .footer-links a { color: rgba(255,255,255,0.45); font-size: 0.82rem; text-decoration: none; }
-    .footer-copy { color: rgba(255,255,255,0.25); font-size: 0.78rem; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kinetic for Dads | The kids' whole schedule in one app</title>
+<meta name="description" content="Games, pickups, early releases, the dentist. Kinetic keeps your kids' whole schedule together, on the calendar you already use, and answers when you ask.">
+<link rel="canonical" href="https://kineticfam.com/for-dads/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kinetic for Dads | The kids' whole schedule in one app">
+<meta property="og:description" content="Games, pickups, early releases, the dentist. Kinetic keeps your kids' whole schedule together, on the calendar you already use, and answers when you ask.">
+<meta property="og:url" content="https://kineticfam.com/for-dads/">
+<meta property="og:image" content="https://kineticfam.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+.letter .letter-title { font-family: var(--display); font-size: 1.5rem; line-height: 1.2; margin-top: 20px; color: var(--navy); }
+.lead-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr); gap: 56px; align-items: center; }
+.page-head.lead { padding: 68px 0 76px; }
+.lead .caption { color: rgba(255,255,255,0.78); margin: 0 0 12px; font-size: 13.5px; }
+.lead .letter p, .lead .sent p { max-width: none; }
+.lead .day-wx { color: var(--gray); }
+.lead .ask { max-width: none; }
+.lead .ask-q { background: var(--blue); color: var(--navy); }
+.lead .ask-a { color: var(--ink); }
+.lead .ask-a b { color: var(--gray); }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 980px) { .lead-grid { grid-template-columns: 1fr; gap: 36px; } }
+@media (max-width: 760px) { .page-head.lead { padding: 44px 0 52px; } }
+</style>
 </head>
 <body>
-
-<nav style="background:#2E3A59;padding:0 32px;height:60px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;">
-    <a href="/" style="font-family:'DM Sans',sans-serif;font-weight:700;font-size:20px;color:white;letter-spacing:-0.02em;text-decoration:none;">Kinetic</a>
-    <div style="display:flex;align-items:center;gap:24px;">
-        <a href="/features/" style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;color:rgba(255,255,255,0.7);text-decoration:none;">Features</a>
-        <a href="/pricing/" style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;color:rgba(255,255,255,0.7);text-decoration:none;">Pricing</a>
-        <a href="/about/" style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;color:rgba(255,255,255,0.7);text-decoration:none;">About</a>
-        <a href="/#signup" style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:600;color:#2E3A59;background:#AFCBFF;padding:8px 18px;border-radius:8px;text-decoration:none;">Get started free</a>
-    </div>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="site on-navy" aria-label="Main">
+  <a href="/" class="nav-logo"><img src="/assets/kinetic-mark.png" alt="" width="30" height="30"><span>Kinetic</span></a>
+  <div class="nav-links">
+    <a href="/features/">Features</a><a href="/pricing/">Pricing</a><a href="/schools/">For schools</a><a href="/about/">About</a><a href="/support/">Support</a>
+    <a href="https://app.kineticfam.com/login">Sign in</a>
+    <a href="/get/" class="nav-cta">Get the app</a>
+  </div>
+  <div class="nav-mobile"><a href="/get/" class="nav-cta-m">Get the app</a><button class="menu-btn" aria-expanded="false" aria-controls="menu" id="menuBtn">Menu</button></div>
+  <div class="menu-panel" id="menu">
+    <a href="https://app.kineticfam.com/login">Sign in</a>
+    <a href="/#signup">Start in your browser</a>
+    <a href="/features/">Features</a><a href="/pricing/">Pricing</a><a href="/schools/">For schools</a><a href="/about/">About</a><a href="/support/">Support</a>
+  </div>
 </nav>
-
-<section class="hero">
-  <div class="hero-badge">For Dads · Family Calendar App</div>
-  <h1>Always Know What's Happening With Your Kids</h1>
-  <p class="hero-sub">Kinetic sends every parent the same daily family briefing. Events, weather, schedules. Both of you informed. Nobody has to be the schedule keeper.</p>
-  <div class="divider"></div>
-  <div class="signup-row">
-    <input type="email" class="signup-input" placeholder="your@email.com">
-    <a href="/" class="signup-btn">Get Started Free</a>
-  </div>
-  <p class="signup-note">Free 14-day trial · 2-minute setup</p>
-</section>
-
-<!-- Scenarios -->
-<section class="scenario">
-  <div class="scenario-inner">
-    <h2>Sound familiar?</h2>
-    <div class="scenario-grid">
-      <div class="scenario-card">
-        <div class="emoji">📅</div>
-        <h3>"Wait, what time is the game?"</h3>
-        <p>You know there's something tonight but you're not sure of the time, the location, or whether you need to bring anything. You have to ask.</p>
+<main id="main">
+<header class="page-head lead on-navy">
+  <div class="wrap">
+    <div class="lead-grid">
+      <div>
+        <h1 class="display">Everything the kids have today, <em>in your pocket.</em></h1>
+        <p class="lede">Games, pickups, early releases, the dentist. Kinetic is an app that keeps your kids' whole schedule together, and answers when you ask.</p>
+        <div class="actions">
+      <a class="btn btn-blue" href="/get/">Get the app</a>
+      <a class="btn btn-ghost" href="/#signup">Start in your browser</a>
+    </div>
+        <p class="fine">Free for 14 days, with no credit card. Keep it for $9.99 a month or $79.99 a year.</p>
       </div>
-      <div class="scenario-card">
-        <div class="emoji">🤷</div>
-        <h3>"Is there school tomorrow?"</h3>
-        <p>Teacher workday? Early release? Snow day? You genuinely don't know and you're the one with the kid in the car at drop-off.</p>
+      <div><p class="caption">An example conversation with Juno, the assistant in the app.</p>
+        <div class="ask" role="group" aria-label="An example conversation with Juno"><div class="ask-q"><span class="vh">You: </span>What time is Leo's game?</div><div class="ask-a"><b>Juno</b>6:15 tonight at Mills Pond Park, against the Tigers.</div><div class="ask-q"><span class="vh">You: </span>Is there school tomorrow?</div><div class="ask-a"><b>Juno</b>Yes, a regular day. They're off Friday for a teacher workday.</div><div class="ask-q"><span class="vh">You: </span>Add Maya's dentist, Thursday at 2.</div><div class="ask-a"><b>Juno</b>Got it. Maya has the dentist Thursday at 2:00.</div></div></div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><h2 class="display">Wherever you happen to look</h2><p>It's the same schedule in all of them.</p></div>
+    <div class="rows three"><div class="row"><h3>Your calendar</h3><p>Connect Google or Apple, and the kids' schedule shows up beside your own. Changes can go both ways. For Apple, set that up in our iPhone app.</p></div><div class="row"><h3>Your email</h3><p>A morning briefing with today, tomorrow, the weekend, and the weather. Choose a time between 6 and 8.</p></div><div class="row"><h3>The app</h3><p>See the day, ask Juno, or add something from the sideline.</p></div></div>
+  </div>
+</section>
+
+<section class="band-beige">
+  <div class="wrap">
+    <div class="duo">
+      <div><h2 class="display">Setting it up</h2></div>
+      <div>
+        <ul class="points" style="margin-top:4px">
+          <li><h3>Add the teams</h3><p>TeamSnap, GameChanger, SportsEngine, or a league calendar. When a coach moves a game, Kinetic picks it up, usually within a few hours.</p></li>
+          <li><h3>Add the school</h3><p>Days off and early releases, when the school publishes them.</p></li>
+          <li><h3>Add who else needs it</h3><p>Their other parent, a grandparent. Everybody works from the same schedule.</p></li>
+        </ul>
+        <p class="fine" style="margin-top:24px">Need a ride, or have a seat? You can ask or offer in the app.</p>
       </div>
-      <div class="scenario-card">
-        <div class="emoji">📱</div>
-        <h3>Texting to ask what's on the calendar</h3>
-        <p>Shouldn't have to happen. But it does, constantly. And it means someone else is carrying the schedule for the whole family.</p>
+    </div>
+  </div>
+</section>
+<section class="tight"><div class="wrap narrow"><h2 class="display">Good reads</h2><p style="margin-top:14px"><a class="text-link" href="/blog/family-calendar-app-comparison/">Family calendar apps, compared</a><br><a class="text-link" href="/blog/organize-school-emails/">How to stop drowning in school emails</a></p></div></section>
+<section class="close on-navy">
+  <div class="wrap">
+    <h2 class="display">See tomorrow before it starts.</h2>
+    <p class="lede">We never sell your family's information and never show you ads. <a href="/privacy/">Privacy</a></p>
+    <div class="actions">
+      <a class="btn btn-blue" href="/get/">Get the app</a>
+      <a class="btn btn-ghost" href="/#signup">Start in your browser</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site on-navy">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">Kinetic Family</div>
+        <div class="foot-tag">Life moves fast. We keep it calm.</div>
       </div>
-      <div class="scenario-card">
-        <div class="emoji">😬</div>
-        <h3>Being reminded — again — the night before</h3>
-        <p>You knew it was coming. You just didn't have it front-of-mind. That's not the same as not caring.</p>
-      </div>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="/features/">Features</a>
+        <a href="/pricing/">Pricing</a>
+        <a href="/schools/">For schools</a>
+        <a href="/about/">About</a>
+        <a href="/blog/">Blog</a>
+        <a href="/support/">Support</a>
+        <a href="https://app.kineticfam.com/login">Sign in</a>
+        <a href="/text-updates/">Text updates</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+        <a href="https://apps.apple.com/us/app/kinetic-family/id6763799971">App Store</a>
+        <a href="https://play.google.com/store/apps/details?id=com.kineticfam.app">Google Play</a>
+      </nav>
     </div>
+    <p class="foot-legal">&copy; 2026 Kinetic Harmony LLC &middot; Fort Lauderdale, FL &middot; <a href="mailto:admin@kineticfam.com">admin@kineticfam.com</a><br>Kinetic Family&trade; is a trademark of Kinetic Harmony LLC.</p>
   </div>
-</section>
-
-<!-- How Kinetic helps -->
-<section class="how-section">
-  <h2>How Kinetic keeps you equally in the loop</h2>
-  <p class="how-intro">Kinetic is an AI morning briefing that lands in your email with everything your family has going on today. Your events, kids' schedules, weather, and school reminders. Built for the morning you're already in.</p>
-  <div class="how-grid">
-    <div class="how-card">
-      <div class="icon">📨</div>
-      <h3>It lands in your inbox</h3>
-      <p>Nothing to go looking for. The briefing arrives by email, in the app, or by text, before your day starts.</p>
-    </div>
-    <div class="how-card">
-      <div class="icon">👨‍👩‍👧‍👦</div>
-      <h3>You both get it</h3>
-      <p>Both parents get the same briefing. You're working from the same information. No one has an information advantage.</p>
-    </div>
-    <div class="how-card">
-      <div class="icon">🤖</div>
-      <h3>AI handles the parsing</h3>
-      <p>Forward a school newsletter, a sports schedule email, a PDF flier. Kinetic's AI extracts the dates and adds them to your briefing. You don't have to do anything manually.</p>
-    </div>
-  </div>
-</section>
-
-<!-- Equalizer -->
-<section class="equal-section">
-  <div class="equal-inner">
-    <h2>The equal parenting app that doesn't feel like a chore</h2>
-    <p>The goal isn't to add another thing to your plate. It's to make sure you're not missing what's already there. Kinetic's whole job is to proactively surface what you need to know, before you need to ask.</p>
-    <p>When both parents have the same information every morning, something shifts. You're more available. More present. Less in the dark.</p>
-    <ul class="equal-list">
-      <li><div class="check">✓</div> Both parents get today's full schedule every morning</li>
-      <li><div class="check">✓</div> School calendars load automatically — holidays, early releases, teacher days</li>
-      <li><div class="check">✓</div> Events you're tagged on appear in your briefing, not just your partner's</li>
-      <li><div class="check">✓</div> Sports scores and upcoming games included (Family plan)</li>
-      <li><div class="check">✓</div> Local weather and news so you know what the day looks like</li>
-    </ul>
-  </div>
-</section>
-
-<!-- Quote -->
-<section class="quote-section">
-  <blockquote>"My wife stopped having to remind me about everything. I just check my Kinetic email in the morning. It takes 30 seconds."</blockquote>
-  <div class="attribution">— Dad in Atlanta, GA</div>
-</section>
-
-<!-- CTA -->
-<section class="cta-final">
-  <h2>Start your morning briefing today</h2>
-  <p>Free to start. Add your partner in 30 seconds. Both of you briefed tomorrow.</p>
-  <a href="/" class="cta-btn">Get Started Free →</a>
-</section>
-
-<!-- Related -->
-<div class="related">
-  <div class="related-inner">
-    <h3>Related reading</h3>
-    <div class="related-links">
-      <a href="/for-moms/" class="related-link">→ Kinetic for Moms — reducing mental load</a>
-      <a href="/blog/reduce-mental-load-parents/" class="related-link">→ How to reduce the mental load as a parent</a>
-      <a href="/blog/family-calendar-app-comparison/" class="related-link">→ Best family calendar apps compared</a>
-    </div>
-  </div>
-</div>
-
-<footer style="background:#2E3A59;color:rgba(255,255,255,0.5);padding:28px 24px;text-align:center;border-top:1px solid rgba(255,255,255,0.08);">
-    <div style="font-family:'DM Sans',sans-serif;font-weight:700;font-size:18px;color:white;letter-spacing:-0.02em;margin-bottom:4px;">Kinetic</div>
-    <div style="font-family:'DM Sans',sans-serif;font-size:11px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:#AFCBFF;margin-bottom:14px;">Life moves fast. We keep it calm.</div>
-    <div style="margin-bottom:12px;">
-        <a href="/privacy/" style="font-family:'Inter',sans-serif;font-size:0.82rem;color:rgba(255,255,255,0.55);text-decoration:none;margin:0 14px;">Privacy</a>
-        <a href="/terms/" style="font-family:'Inter',sans-serif;font-size:0.82rem;color:rgba(255,255,255,0.55);text-decoration:none;margin:0 14px;">Terms</a>
-        <a href="mailto:admin@kineticfam.com" style="font-family:'Inter',sans-serif;font-size:0.82rem;color:rgba(255,255,255,0.55);text-decoration:none;margin:0 14px;">Contact</a>
-    </div>
-    <p style="font-family:'Inter',sans-serif;font-size:0.78rem;color:rgba(255,255,255,0.3);">&#169; 2026 Kinetic Harmony LLC</p>
 </footer>
-
+<script>
+(function () {
+  var b = document.getElementById('menuBtn'), m = document.getElementById('menu');
+  if (!b || !m) return;
+  b.addEventListener('click', function () {
+    var open = m.classList.toggle('open');
+    b.setAttribute('aria-expanded', open ? 'true' : 'false'); b.textContent = open ? 'Close' : 'Menu';
+  });
+  m.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') { m.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); b.textContent = 'Menu'; }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && m.classList.contains('open')) { m.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); b.textContent = 'Menu'; b.focus(); }
+  });
+})();
+</script>
+<script src="/assets/kf-attribution.js" defer></script>
 </body>
 </html>

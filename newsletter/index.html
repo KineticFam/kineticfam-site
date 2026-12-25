@@ -1,106 +1,160 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Family Newsletter App | Daily AI Briefing for Families | Kinetic</title>
-    <meta name="description" content="Kinetic is a personalized daily family newsletter delivered every morning — your schedule, weather, local news, events, and reminders in one email." />
-    <link rel="canonical" href="https://kineticfam.com/newsletter/" />
-    <meta property="og:title" content="Family Newsletter App | Daily AI Briefing for Families | Kinetic">
-    <meta property="og:description" content="Kinetic delivers a personalized daily family newsletter every morning — your schedule, weather, local news, events, and reminders in one email.">
-    <meta property="og:url" content="https://kineticfam.com/newsletter/">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Kinetic Family Newsletter","description":"Kinetic delivers a personalized AI-powered daily morning briefing for families — schedule, weather, local events, news, and reminders every morning.","url":"https://kineticfam.com","applicationCategory":"LifestyleApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <style>*{{margin:0;padding:0;box-sizing:border-box;}}:root {
-            --navy:  #2E3A59;
-            --blue:  #AFCBFF;
-            --sage:  #CFE8D5;
-            --beige: #F5F1EA;
-            --gray:  #7A7A7A;
-            --white: #FFFFFF;
-        }}body{{font-family:'Inter',-apple-system,sans-serif;background:#fff;color:#1a1f36;}}h1,h2,h3{{font-family:'DM Sans','Inter',sans-serif;}}
-    .hero{{background:linear-gradient(135deg,var(--blue) 0%,#3D4F6E 60%,var(--orange) 100%);padding:64px 24px;text-align:center;color:#fff;}}
-    .hero h1{{font-size:2.2rem;margin-bottom:14px;max-width:800px;margin-left:auto;margin-right:auto;}}
-    .hero p{{font-size:1.15rem;opacity:0.9;max-width:620px;margin:16px auto 0;}}
-    .content{{max-width:860px;margin:0 auto;padding:56px 24px;}}
-    .content h2{{font-size:1.5rem;margin:44px 0 16px;color:var(--dark);}}
-    .content h3{{font-size:1.15rem;margin:28px 0 10px;color:var(--dark);}}
-    .content p{{line-height:1.8;margin-bottom:18px;font-size:1.05rem;color:#333;}}
-    .content ul{{margin:0 0 20px 28px;}}.content ul li{{line-height:1.75;margin-bottom:8px;font-size:1.05rem;color:#333;}}
-    .content a{{color:var(--blue);}}
-    .feature-grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px;margin:24px 0 40px;}}
-    .feature-card{{background:#f0f4ff;border-radius:14px;padding:24px;}}
-    .feature-card .icon{{font-size:1.8rem;margin-bottom:10px;}}
-    .feature-card h3{{font-size:1rem;margin-bottom:8px;margin-top:0;color:var(--dark);}}
-    .feature-card p{{font-size:0.9rem;color:#555;margin:0;line-height:1.6;}}
-    .cta-box{{background:linear-gradient(135deg,var(--blue),var(--orange));border-radius:16px;padding:40px;text-align:center;color:#fff;margin:48px 0;}}
-    .cta-box h2{{font-size:1.6rem;margin-bottom:12px;}}
-    .cta-box p{{opacity:0.9;margin-bottom:24px;font-size:1.05rem;}}
-    .cta-btn{{display:inline-block;background:#fff;color:var(--blue);padding:14px 40px;border-radius:40px;font-weight:700;text-decoration:none;font-size:1.05rem;}}
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Daily Family Newsletter Nobody Has to Write | Kinetic Family</title>
+<meta name="description" content="Kinetic gathers your teams, school, and calendars in one place, then sends a morning briefing: your schedule, the weather, and a little news.">
+<link rel="canonical" href="https://kineticfam.com/newsletter/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="A Daily Family Newsletter Nobody Has to Write | Kinetic Family">
+<meta property="og:description" content="Kinetic gathers your teams, school, and calendars in one place, then sends a morning briefing: your schedule, the weather, and a little news.">
+<meta property="og:url" content="https://kineticfam.com/newsletter/">
+<meta property="og:image" content="https://kineticfam.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+.letter .letter-title { font-family: var(--display); font-size: 1.5rem; line-height: 1.2; margin-top: 20px; color: var(--navy); }
+.lead-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr); gap: 56px; align-items: center; }
+.page-head.lead { padding: 68px 0 76px; }
+.lead .caption { color: rgba(255,255,255,0.78); margin: 0 0 12px; font-size: 13.5px; }
+.lead .letter p, .lead .sent p { max-width: none; }
+.lead .day-wx { color: var(--gray); }
+.lead .ask { max-width: none; }
+.lead .ask-q { background: var(--blue); color: var(--navy); }
+.lead .ask-a { color: var(--ink); }
+.lead .ask-a b { color: var(--gray); }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 980px) { .lead-grid { grid-template-columns: 1fr; gap: 36px; } }
+@media (max-width: 760px) { .page-head.lead { padding: 44px 0 52px; } }
+</style>
 </head>
 <body>
-<nav style="background:#2E3A59;padding:0 32px;height:60px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;">
-    <a href="/" style="font-family:'DM Sans',sans-serif;font-weight:700;font-size:20px;color:white;letter-spacing:-0.02em;text-decoration:none;">Kinetic</a>
-    <div style="display:flex;align-items:center;gap:24px;">
-        <a href="/features/" style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;color:rgba(255,255,255,0.7);text-decoration:none;">Features</a>
-        <a href="/pricing/" style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;color:rgba(255,255,255,0.7);text-decoration:none;">Pricing</a>
-        <a href="/about/" style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;color:rgba(255,255,255,0.7);text-decoration:none;">About</a>
-        <a href="/#signup" style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:600;color:#2E3A59;background:#AFCBFF;padding:8px 18px;border-radius:8px;text-decoration:none;">Get started free</a>
-    </div>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="site on-navy" aria-label="Main">
+  <a href="/" class="nav-logo"><img src="/assets/kinetic-mark.png" alt="" width="30" height="30"><span>Kinetic</span></a>
+  <div class="nav-links">
+    <a href="/features/">Features</a><a href="/pricing/">Pricing</a><a href="/schools/">For schools</a><a href="/about/">About</a><a href="/support/">Support</a>
+    <a href="https://app.kineticfam.com/login">Sign in</a>
+    <a href="/get/" class="nav-cta">Get the app</a>
+  </div>
+  <div class="nav-mobile"><a href="/get/" class="nav-cta-m">Get the app</a><button class="menu-btn" aria-expanded="false" aria-controls="menu" id="menuBtn">Menu</button></div>
+  <div class="menu-panel" id="menu">
+    <a href="https://app.kineticfam.com/login">Sign in</a>
+    <a href="/#signup">Start in your browser</a>
+    <a href="/features/">Features</a><a href="/pricing/">Pricing</a><a href="/schools/">For schools</a><a href="/about/">About</a><a href="/support/">Support</a>
+  </div>
 </nav>
-<div class="hero">
-    <h1>A Daily Family Newsletter That Writes Itself</h1>
-    <p>Kinetic delivers a personalized morning briefing for your family every day — your schedule, local weather, top news, nearby events, and reminders. All in one email. Automatically.</p>
-</div>
-<div class="content">
-    <p>Most family newsletters require someone to write them. Kinetic generates one for you — built from your family's actual schedule, your local weather, news from your area, and events happening near you. No writing. No maintenance. It just arrives.</p>
-
-    <h2>What's in Every Morning Briefing</h2>
-    <div class="feature-grid">
-        <div class="feature-card"><div class="icon">📅</div><h3>Today's Family Schedule</h3><p>Every event for every family member — what's happening today, in one view, before anyone asks.</p></div>
-        <div class="feature-card"><div class="icon">📆</div><h3>Two-Week Lookahead</h3><p>What's coming up that needs preparation. No more surprises. No more last-minute scrambles.</p></div>
-        <div class="feature-card"><div class="icon">🌤️</div><h3>Local Weather</h3><p>Highs, lows, rain chance, UV index — for your zip code, before you leave the house.</p></div>
-        <div class="feature-card"><div class="icon">📰</div><h3>Top Headlines</h3><p>Five national stories and local news from your area. Stay informed without doomscrolling.</p></div>
-        <div class="feature-card"><div class="icon">🎉</div><h3>Events Near You</h3><p>Festivals, concerts, sports, and family activities within 30 miles of your home.</p></div>
-        <div class="feature-card"><div class="icon">🔔</div><h3>Reminders & Birthdays</h3><p>Set a reminder by emailing it in. Birthdays repeat every year automatically.</p></div>
+<main id="main">
+<header class="page-head lead on-navy">
+  <div class="wrap">
+    <div class="lead-grid">
+      <div>
+        <h1 class="display">The family newsletter <em>nobody has to write.</em></h1>
+        <p class="lede">Kinetic is an app that gathers your teams, school, and calendars in one place. Then it sends your family a morning briefing: your own schedule, the weather, and a little news.</p>
+        <div class="actions">
+      <a class="btn btn-blue" href="/get/">Get the app</a>
+      <a class="btn btn-ghost" href="/#signup">Start in your browser</a>
     </div>
-
-    <h2>How Your Schedule Gets Into It</h2>
-    <p>The briefing builds itself from what you send it. Forward a school newsletter email — Kinetic reads it and pulls out every date. Attach a PDF sports schedule — Kinetic extracts every game. Snap a photo of the schedule on the fridge — Kinetic reads that too. Or just type it: "Emma's recital, Saturday 2pm."</p>
-    <p>Whatever you send in, Kinetic adds to your family's picture and surfaces it in your morning briefing when it's relevant. No manual calendar entry. The newsletter arrives whether or not you thought to check anything.</p>
-
-    <h2>Why Email Works</h2>
-    <p>Every adult in your family already checks email every morning. Kinetic works with that habit instead of requiring you to build a new one. There's no notification to enable and no password to share with your partner. The briefing goes to your normal email address, in a format anyone can read.</p>
-    <p>This also means the whole family benefits without the whole family needing to sign up. One person subscribes. Everyone gets the briefing.</p>
-
-    <h2>How It Differs from a Family Newsletter Service</h2>
-    <p>Traditional family newsletter tools (Tinybeans, family group chats, shared Google Docs) require someone to curate and write the content. Kinetic is different: it synthesizes information you've already sent it and generates a briefing automatically. The intelligence is in the synthesis — understanding what matters today, what's coming up, what's worth surfacing.</p>
-    <p>Think of it less like a newsletter service and more like a very organized household assistant who reads your emails, watches your calendar, and sends you a daily briefing before the day starts.</p>
-
-    <div class="cta-box">
-        <h2>Start Your Family's Daily Briefing</h2>
-        <p>Three fields. Thirty seconds. Your first briefing arrives tomorrow morning.</p>
-        <a href="/" class="cta-btn">Try Kinetic Free →</a>
+        <p class="fine">Free for 14 days, with no credit card. Keep it for $9.99 a month or $79.99 a year.</p>
+      </div>
+      <div><p class="caption">An example of the morning briefing, for a made-up family.</p>
+        <div class="letter">
+          <div class="letter-from"><img src="/assets/kinetic-mark-color-web.png" alt="" width="26" height="26"><span><b>Kinetic</b> &middot; your morning briefing</span></div>
+          <p class="letter-title">Happy Friday, Parkers.</p>
+          <p>No school today. It's a teacher workday. Maya has piano at 10:00, and Leo's team picture is at 4:30 at Mills Pond Park.</p><p>Rain this morning, clearing by lunch. 74 for the team picture.</p>
+          <p class="letter-week">This weekend: two games on Saturday, across town from each other. Near you: an outdoor concert on Saturday night.</p>
+        </div></div>
     </div>
+  </div>
+</header>
 
-    <h2>Related Resources</h2>
-    <ul>
-        <li><a href="/blog/family-morning-briefing/">What Is a Family Morning Briefing?</a></li>
-        <li><a href="/blog/ai-family-organizer/">AI Family Organizer: What It Is and Why Busy Parents Are Switching</a></li>
-        <li><a href="/blog/reduce-mental-load-parents/">How to Reduce Mental Load as a Parent</a></li>
-        <li><a href="/blog/organize-school-emails/">How to Stop Drowning in School Emails</a></li>
-    </ul>
-</div>
-<footer style="background:#2E3A59;color:rgba(255,255,255,0.5);padding:28px 24px;text-align:center;border-top:1px solid rgba(255,255,255,0.08);">
-    <div style="font-family:'DM Sans',sans-serif;font-weight:700;font-size:18px;color:white;letter-spacing:-0.02em;margin-bottom:4px;">Kinetic</div>
-    <div style="font-family:'DM Sans',sans-serif;font-size:11px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:#AFCBFF;margin-bottom:14px;">Life moves fast. We keep it calm.</div>
-    <div style="margin-bottom:12px;">
-        <a href="/privacy/" style="font-family:'Inter',sans-serif;font-size:0.82rem;color:rgba(255,255,255,0.55);text-decoration:none;margin:0 14px;">Privacy</a>
-        <a href="/terms/" style="font-family:'Inter',sans-serif;font-size:0.82rem;color:rgba(255,255,255,0.55);text-decoration:none;margin:0 14px;">Terms</a>
-        <a href="mailto:admin@kineticfam.com" style="font-family:'Inter',sans-serif;font-size:0.82rem;color:rgba(255,255,255,0.55);text-decoration:none;margin:0 14px;">Contact</a>
+<section>
+  <div class="wrap">
+    <div class="section-head"><h2 class="display">What's in the morning briefing</h2></div>
+    <div class="rows"><div class="row"><h3>Today, for everyone</h3><p>Who needs to be where, and when.</p></div><div class="row"><h3>What's next</h3><p>Tomorrow, the weekend, and the next school date worth knowing about.</p></div><div class="row"><h3>The weather</h3><p>For where you live.</p></div><div class="row"><h3>A little news</h3><p>A few headlines, and events near you. If your school provides Kinetic, your briefing leaves these out.</p></div></div>
+  </div>
+</section>
+
+<section class="band-beige">
+  <div class="wrap">
+    <div class="duo">
+      <div>
+        <h2 class="display">Where it all comes from</h2>
+        <ul class="points">
+          <li><h3>Your teams and school</h3><p>Add their calendars and Kinetic keeps up with changes.</p></li>
+          <li><h3>Your own calendar</h3><p>Google, Apple, Outlook, and others.</p></li>
+          <li><h3>Whatever you send</h3><p>Forward the camp confirmation, or snap a photo of the flyer.</p></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="display">Email, app, or text</h2>
+        <ul class="points">
+          <li><h3>Email</h3><p>The full briefing, at a time you choose between 6 and 8 in the morning.</p></li>
+          <li><h3>The app</h3><p>Your day at a glance, whenever you want it.</p></li>
+          <li><h3>Text</h3><p>A short version of today, if you'd rather have that.</p></li>
+        </ul>
+      </div>
     </div>
-    <p style="font-family:'Inter',sans-serif;font-size:0.78rem;color:rgba(255,255,255,0.3);">&#169; 2026 Kinetic Harmony LLC</p>
-</footer></body></html>
+  </div>
+</section>
+<section class="tight"><div class="wrap narrow"><h2 class="display">Good reads</h2><p style="margin-top:14px"><a class="text-link" href="/blog/family-morning-briefing/">What is a family morning briefing?</a><br><a class="text-link" href="/blog/ai-family-organizer/">What an AI family organizer is</a></p></div></section>
+<section class="close on-navy">
+  <div class="wrap">
+    <h2 class="display">Start with tomorrow morning.</h2>
+    <p class="lede">We never sell your family's information and never show you ads. <a href="/privacy/">Privacy</a></p>
+    <div class="actions">
+      <a class="btn btn-blue" href="/get/">Get the app</a>
+      <a class="btn btn-ghost" href="/#signup">Start in your browser</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site on-navy">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">Kinetic Family</div>
+        <div class="foot-tag">Life moves fast. We keep it calm.</div>
+      </div>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="/features/">Features</a>
+        <a href="/pricing/">Pricing</a>
+        <a href="/schools/">For schools</a>
+        <a href="/about/">About</a>
+        <a href="/blog/">Blog</a>
+        <a href="/support/">Support</a>
+        <a href="https://app.kineticfam.com/login">Sign in</a>
+        <a href="/text-updates/">Text updates</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+        <a href="https://apps.apple.com/us/app/kinetic-family/id6763799971">App Store</a>
+        <a href="https://play.google.com/store/apps/details?id=com.kineticfam.app">Google Play</a>
+      </nav>
+    </div>
+    <p class="foot-legal">&copy; 2026 Kinetic Harmony LLC &middot; Fort Lauderdale, FL &middot; <a href="mailto:admin@kineticfam.com">admin@kineticfam.com</a><br>Kinetic Family&trade; is a trademark of Kinetic Harmony LLC.</p>
+  </div>
+</footer>
+<script>
+(function () {
+  var b = document.getElementById('menuBtn'), m = document.getElementById('menu');
+  if (!b || !m) return;
+  b.addEventListener('click', function () {
+    var open = m.classList.toggle('open');
+    b.setAttribute('aria-expanded', open ? 'true' : 'false'); b.textContent = open ? 'Close' : 'Menu';
+  });
+  m.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') { m.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); b.textContent = 'Menu'; }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && m.classList.contains('open')) { m.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); b.textContent = 'Menu'; b.focus(); }
+  });
+})();
+</script>
+<script src="/assets/kf-attribution.js" defer></script>
+</body>
+</html>
