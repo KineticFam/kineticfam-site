@@ -27,7 +27,7 @@
   --read: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --display: 'DM Serif Display', Georgia, serif;
 }
-html { scroll-behavior: smooth; scrollbar-color: #B9C0CF var(--paper); }
+html { scroll-padding-top: 84px; scroll-behavior: smooth; scrollbar-color: #B9C0CF var(--paper); }
 body {
   font-family: var(--read);
   background: #fff;

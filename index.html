@@ -80,7 +80,7 @@
 .trace p { margin-top: 8px; font-size: 13.5px; line-height: 1.5; color: var(--ink); background: var(--paper); border-radius: 10px; padding: 10px 12px; max-width: none; }
 .day-row { transition: opacity .25s var(--ease); }
 .day-row.is-quiet { opacity: .45; }
-.works-with { margin-top: 10px; font-size: 14.5px; color: var(--ink); max-width: none; }
+.works-with { margin-top: 12px; font-size: 15px; color: var(--ink); max-width: 46ch; }
 .hero-b .day { padding-bottom: 8px; }
 .day-empty { padding: 14px 24px; border-top: 1px solid var(--border); color: var(--gray); font-size: 14px; }
 @media (max-width: 980px) { .hero-b-top { grid-template-columns: 1fr; gap: 36px; } .hero-b { padding: 44px 0 56px; } }
@@ -126,6 +126,7 @@
       <a class="btn btn-line" href="/#signup">Start in your browser</a>
     </div>
         <p class="fine">Free for 14 days, then <b>$9.99 a month</b>. No credit card to start. On iPhone, Android, and the web.</p>
+        <p class="works-with">Works with TeamSnap, GameChanger, and SportsEngine, and with your Google, Apple, or Outlook calendar.</p>
       </div>
       <div>
         <div class="day settle" id="demoDay">
@@ -193,7 +194,6 @@
           </ul>
         </div>
         <p class="caption">An example family's Thursday. Yours will have your teams, your school, and your kids.</p>
-        <p class="works-with">Works with TeamSnap, GameChanger, and SportsEngine, and with your Google, Apple, or Outlook calendar.</p>
       </div>
     </div>
   </div>
@@ -535,6 +535,7 @@ function handleSignup() {
         <a href="/about/">About</a>
         <a href="/blog/">Blog</a>
         <a href="/support/">Support</a>
+        <a href="https://app.kineticfam.com/login">Sign in</a>
         <a href="/text-updates/">Text updates</a>
         <a href="/privacy/">Privacy</a>
         <a href="/terms/">Terms</a>

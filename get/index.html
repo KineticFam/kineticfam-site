@@ -1,181 +1,118 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Get Kinetic — Life moves fast. We keep it calm.</title>
-  <meta name="description" content="Kinetic is the parenting platform that brings every schedule, practice, and plan into one calm morning briefing. Download free on the App Store or Google Play." />
-  <link rel="canonical" href="https://kineticfam.com/get" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get Kinetic | Kinetic Family</title>
+<meta name="description" content="Download Kinetic Family for iPhone, iPad, or Android. Every team, school, and calendar in one place, with today ready before you're up.">
+<link rel="canonical" href="https://kineticfam.com/get/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Get Kinetic | Kinetic Family">
+<meta property="og:description" content="Download Kinetic Family for iPhone, iPad, or Android. Every team, school, and calendar in one place, with today ready before you're up.">
+<meta property="og:url" content="https://kineticfam.com/get/">
+<meta property="og:image" content="https://kineticfam.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
 
-  <!-- Link-preview card (reuses the site's Open Graph image) -->
-  <meta property="og:title" content="Kinetic | Built for the complexity of family life" />
-  <meta property="og:description" content="The parenting platform that brings every schedule, practice, and plan into one morning briefing. Download free on the App Store or Google Play." />
-  <meta property="og:image" content="https://kineticfam.com/assets/og-image.png" />
-  <meta property="og:url" content="https://kineticfam.com/get" />
-  <meta property="og:type" content="website" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://kineticfam.com/assets/og-image.png" />
-
-  <link rel="icon" href="/assets/favicon.png" />
-  <link rel="apple-touch-icon" href="/assets/favicon.png" />
-  <meta name="theme-color" content="#0F1E31" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <style>
-    * { margin:0; padding:0; box-sizing:border-box; }
-    :root{
-      --navy:#1A3A5C; --deep:#0F1E31; --ink:#1C2A3D;
-      --teal:#3D6879; --peri:#7A84B5; --mint:#98D5B3; --gold:#C7A578; --cream:#F7F5F1;
-      --line:rgba(247,245,241,0.12);
-      --font:'Avenir Next','Avenir','DM Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
-    }
-    html{ -webkit-text-size-adjust:100%; }
-    body{
-      font-family:var(--font);
-      color:var(--cream);
-      background:radial-gradient(1100px 660px at 50% -10%, #21456A 0%, var(--navy) 44%, var(--deep) 100%);
-      background-attachment:fixed;
-      min-height:100vh;
-      -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
-      padding:calc(env(safe-area-inset-top) + 54px) 22px calc(env(safe-area-inset-bottom) + 56px);
-    }
-    .wrap{ max-width:600px; margin:0 auto; }
-
-    /* Logo: full-color mark + white wordmark (DM Sans) */
-    .brand{ text-align:center; margin-bottom:22px; }
-    .brand .mark{ display:block; width:96px; height:auto; margin:0 auto 14px; }
-    .brand .word{ font-family:'DM Sans',sans-serif; font-weight:500; font-size:40px; letter-spacing:-0.5px; color:#fff; line-height:1; }
-    .tagline{
-      text-align:center; font-size:12px; letter-spacing:2.6px; text-transform:uppercase;
-      color:var(--mint); font-weight:600; margin-bottom:42px;
-    }
-
-    h1{
-      text-align:center; font-weight:600; font-size:clamp(2rem,5.4vw,2.9rem);
-      line-height:1.16; letter-spacing:-0.6px; margin-bottom:18px;
-    }
-    h1 em{ font-style:italic; font-weight:600; color:var(--mint); }
-    .sub{
-      text-align:center; font-size:1.06rem; line-height:1.62;
-      color:rgba(247,245,241,0.76); max-width:486px; margin:0 auto 40px; font-weight:400;
-    }
-
-    .cta-wrap{ display:flex; flex-wrap:wrap; justify-content:center; gap:14px; text-align:center; margin-bottom:13px; }
-    .appstore{
-      display:inline-flex; align-items:center; gap:13px;
-      background:var(--cream); color:var(--deep); text-decoration:none;
-      border-radius:14px; padding:15px 28px;
-      box-shadow:0 14px 36px rgba(0,0,0,0.34);
-      transition:transform .15s ease, box-shadow .15s ease;
-    }
-    .appstore:hover{ transform:translateY(-1px); box-shadow:0 18px 44px rgba(0,0,0,0.4); }
-    .appstore svg{ width:27px; height:27px; flex:none; }
-    .appstore .l{ display:flex; flex-direction:column; line-height:1.08; text-align:left; }
-    .appstore .l small{ font-size:11px; font-weight:600; opacity:.66; }
-    .appstore .l span{ font-size:19px; font-weight:700; letter-spacing:-0.2px; }
-    .free{ text-align:center; font-size:13px; color:rgba(247,245,241,0.55); margin-bottom:48px; }
-
-    .features{ display:flex; flex-direction:column; gap:13px; margin-bottom:48px; }
-    .card{
-      background:rgba(247,245,241,0.05); border:1px solid var(--line); border-radius:16px;
-      padding:20px 22px; display:flex; gap:15px; align-items:flex-start;
-    }
-    .dot{ flex:none; width:9px; height:9px; border-radius:50%; margin-top:8px; }
-    .card h3{ font-size:16px; font-weight:700; margin-bottom:5px; letter-spacing:-0.2px; }
-    .card p{ font-size:14.5px; line-height:1.55; color:rgba(247,245,241,0.74); }
-
-    .foot{ text-align:center; border-top:1px solid var(--line); padding-top:30px; }
-    .foot .links{ font-size:13px; }
-    .foot .links a{ color:rgba(247,245,241,0.72); text-decoration:none; margin:0 9px; }
-    .foot .links a:hover{ color:#fff; }
-    .foot .slogan{ margin-top:18px; font-size:11.5px; letter-spacing:1.8px; text-transform:uppercase; color:rgba(247,245,241,0.4); }
-
-    @media (max-width:430px){ .brand .mark{ width:84px; } .brand .word{ font-size:35px; } .sub{ font-size:1rem; } }
-  </style>
 </head>
 <body>
-  <div class="wrap">
-
-    <div class="brand">
-      <img class="mark" src="/assets/kinetic-mark-color-web.png" alt="" />
-      <div class="word">Kinetic</div>
-    </div>
-    <div class="tagline">Life moves fast. We keep it calm.</div>
-
-    <h1>Built for the complexity of <em>family life</em>.</h1>
-    <p class="sub">
-      Kinetic is the parenting platform that brings every schedule, practice, and plan
-      into one place — and sends it to you each morning, before the day begins.
-    </p>
-
-    <div class="cta-wrap">
-      <a class="appstore" id="appstore" href="https://apps.apple.com/us/app/kinetic-family/id6763799971">
-        <svg viewBox="0 0 24 24" fill="#0F1E31" aria-hidden="true"><path d="M16.36 12.78c.02 2.5 2.19 3.33 2.22 3.34-.02.06-.35 1.2-1.15 2.37-.69 1.02-1.41 2.03-2.55 2.05-1.11.02-1.47-.66-2.75-.66-1.27 0-1.67.64-2.72.68-1.09.04-1.93-1.1-2.63-2.11-1.43-2.07-2.52-5.84-1.05-8.4.73-1.27 2.03-2.07 3.44-2.09 1.07-.02 2.09.72 2.75.72.66 0 1.9-.89 3.2-.76.54.02 2.07.22 3.05 1.65-.08.05-1.82 1.06-1.8 3.16zM14.28 5.5c.58-.71.98-1.69.87-2.67-.84.03-1.86.56-2.47 1.26-.54.62-1.02 1.62-.89 2.58.94.07 1.9-.47 2.49-1.17z"/></svg>
-        <span class="l"><small>Download on the</small><span>App Store</span></span>
-      </a>
-      <a class="appstore" href="https://play.google.com/store/apps/details?id=com.kineticfam.app">
-        <span class="l"><small>Get it on</small><span>Google Play</span></span>
-      </a>
-    </div>
-    <div class="free">Free to download · iPhone, iPad &amp; Android</div>
-
-    <div class="features">
-      <div class="card">
-        <span class="dot" style="background:var(--mint);"></span>
-        <div>
-          <h3>Your morning briefing</h3>
-          <p>Each morning, a clear look at everyone's day — events, weather, and who needs to be where. It comes to you; you don't have to go check it.</p>
-        </div>
-      </div>
-      <div class="card">
-        <span class="dot" style="background:var(--peri);"></span>
-        <div>
-          <h3>Just forward it over</h3>
-          <p>Text or email your plans to your Kinetic assistant — a screenshot, a forwarded email, a photo of the season schedule — and it's added to your family's week automatically.</p>
-        </div>
-      </div>
-      <div class="card">
-        <span class="dot" style="background:var(--gold);"></span>
-        <div>
-          <h3>Carpools, handled</h3>
-          <p>Set up and share the driving for practices, games, and activities — coordinated fairly, and without the endless group text.</p>
-        </div>
-      </div>
-      <div class="card">
-        <span class="dot" style="background:var(--teal);"></span>
-        <div>
-          <h3>All your leagues, together</h3>
-          <p>Connect your youth-sports league apps and calendars, and Kinetic combines them into one schedule — every team, every kid, in one place.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="foot">
-      <div class="links">
-        <a href="/">kineticfam.com</a> · <a href="/privacy/">Privacy</a>
-      </div>
-      <div class="slogan">Life moves fast. We keep it calm.</div>
-    </div>
-
+<a class="skip" href="#main">Skip to content</a>
+<nav class="site on-navy" aria-label="Main">
+  <a href="/" class="nav-logo"><img src="/assets/kinetic-mark.png" alt="" width="30" height="30"><span>Kinetic</span></a>
+  <div class="nav-links">
+    <a href="/features/">Features</a><a href="/pricing/">Pricing</a><a href="/schools/">For schools</a><a href="/about/">About</a><a href="/support/">Support</a>
+    <a href="https://app.kineticfam.com/login">Sign in</a>
+    <a href="/get/" class="nav-cta">Get the app</a>
   </div>
+  <div class="nav-mobile"><a href="/get/" class="nav-cta-m">Get the app</a><button class="menu-btn" aria-expanded="false" aria-controls="menu" id="menuBtn">Menu</button></div>
+  <div class="menu-panel" id="menu">
+    <a href="https://app.kineticfam.com/login">Sign in</a>
+    <a href="/#signup">Start in your browser</a>
+    <a href="/features/">Features</a><a href="/pricing/">Pricing</a><a href="/schools/">For schools</a><a href="/about/">About</a><a href="/support/">Support</a>
+  </div>
+</nav>
+<main id="main">
+<header class="page-head on-navy">
+  <div class="wrap">
+    <h1 class="display">Get Kinetic. <em>Tomorrow starts calmer.</em></h1>
+    <p class="lede">Every team, school, and calendar in one place, with today ready for you before you're up.</p>
+    <div class="stores">
+      <a class="btn btn-blue" id="appstore" href="https://apps.apple.com/us/app/kinetic-family/id6763799971">Download on the App Store</a>
+      <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=com.kineticfam.app">Get it on Google Play</a>
+    </div>
+    <p class="fine">Free for 14 days, then $9.99 a month. No credit card to start. On iPhone, iPad, and Android.</p>
+    <p class="fine">On a computer? <a href="/#signup">Start in your browser</a>.</p>
+  </div>
+</header>
 
-  <script>
-    // Carry the inviter's campaign/ref onto the App Store link as a campaign
-    // token (ct), best-effort, so installs from a share can be grouped in
-    // App Store Connect → App Analytics. Plain link still works if this no-ops.
-    (function () {
-      try {
-        var p = new URLSearchParams(window.location.search);
-        var ct = p.get('utm_campaign') || (p.get('ref') ? 'invite-' + p.get('ref') : 'invite-share');
-        var a = document.getElementById('appstore');
-        var url = new URL(a.href);
-        url.searchParams.set('ct', ct.substring(0, 40));
-        a.href = url.toString();
-      } catch (e) {}
-    })();
-  </script>
+<section>
+  <div class="wrap">
+    <div class="section-head"><h2 class="display">What you'll have by tomorrow morning</h2></div>
+    <div class="rows"><div class="row"><h3>All your teams, together</h3><p>Add your TeamSnap, GameChanger, or SportsEngine calendars and Kinetic puts every team and every kid in one schedule.</p></div><div class="row"><h3>Your morning briefing</h3><p>A clear look at everyone's day, with the weather and who needs to be where. It comes to you.</p></div><div class="row"><h3>Just forward it over</h3><p>A forwarded email, a screenshot, a photo of the season schedule. Send it to Kinetic and it's on your family's week.</p></div><div class="row"><h3>Carpools, settled</h3><p>Offer a ride or ask for one. Everyone knows who's driving.</p></div></div>
+    <p style="margin-top:28px"><a class="text-link" href="/features/">See everything Kinetic does</a></p>
+  </div>
+</section>
+<script>
+// Carry the inviter's campaign/ref onto the App Store link as a campaign
+// token (ct), best-effort, so installs from a share can be grouped in
+// App Store Connect. The plain link still works if this does nothing.
+(function () {
+  try {
+    var p = new URLSearchParams(window.location.search);
+    var ct = p.get('utm_campaign') || (p.get('ref') ? 'invite-' + p.get('ref') : 'invite-share');
+    var a = document.getElementById('appstore');
+    var url = new URL(a.href);
+    url.searchParams.set('ct', ct.substring(0, 40));
+    a.href = url.toString();
+  } catch (e) {}
+})();
+</script>
+</main>
+<footer class="site on-navy">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">Kinetic Family</div>
+        <div class="foot-tag">Life moves fast. We keep it calm.</div>
+      </div>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="/features/">Features</a>
+        <a href="/pricing/">Pricing</a>
+        <a href="/schools/">For schools</a>
+        <a href="/about/">About</a>
+        <a href="/blog/">Blog</a>
+        <a href="/support/">Support</a>
+        <a href="https://app.kineticfam.com/login">Sign in</a>
+        <a href="/text-updates/">Text updates</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+        <a href="https://apps.apple.com/us/app/kinetic-family/id6763799971">App Store</a>
+        <a href="https://play.google.com/store/apps/details?id=com.kineticfam.app">Google Play</a>
+      </nav>
+    </div>
+    <p class="foot-legal">&copy; 2026 Kinetic Harmony LLC &middot; Fort Lauderdale, FL &middot; <a href="mailto:admin@kineticfam.com">admin@kineticfam.com</a><br>Kinetic Family&trade; is a trademark of Kinetic Harmony LLC.</p>
+  </div>
+</footer>
+<script>
+(function () {
+  var b = document.getElementById('menuBtn'), m = document.getElementById('menu');
+  if (!b || !m) return;
+  b.addEventListener('click', function () {
+    var open = m.classList.toggle('open');
+    b.setAttribute('aria-expanded', open ? 'true' : 'false'); b.textContent = open ? 'Close' : 'Menu';
+  });
+  m.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') { m.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); b.textContent = 'Menu'; }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && m.classList.contains('open')) { m.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); b.textContent = 'Menu'; b.focus(); }
+  });
+})();
+</script>
+<script src="/assets/kf-attribution.js" defer></script>
 </body>
 </html>
